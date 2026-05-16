@@ -1,0 +1,26 @@
+import random
+slimer=random.randint(1,6)
+print(slimer)
+m=[]
+kurbanlar=[]
+kurtulan=[]
+infaz=""
+ölü=0
+tık=1
+for i in range(6):
+    sec=input(f"{i+1}. mahkumun adını yaz")
+    print("secildi")
+    kurbanlar.append(sec)
+while ölü==False:
+    if(tık==slimer):
+        print(f"{tık} öldü")
+        ölü=1
+        infaz=kurbanlar[tık-1]
+        print(infaz)
+        continue
+    else:
+        print(f"{tık} kurtuldu")
+        kurtulan.append(kurbanlar[tık-1])
+        print(kurtulan)
+        tık+=1
+
